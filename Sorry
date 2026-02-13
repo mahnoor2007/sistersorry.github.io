@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+//First HTML page
+    <div id="sticker"></div>
+    <p><b>Sorry🥹!</b>
+    <br>
+   <p> Mishuu💕, i will never do this with you😊.
+    <br>
+    You`r the best sister ever🥰.
+    <br>
+    Please except my apology🥹.</p>
+    <br>
+    <button onclick="location.href='3index.html'">Ok❤️</button>                                                             
+    <button style="margin-left: 15px;" onclick="location.href='2index.html'">No👿</button>
+ 
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+//Second Page of HTML
+<body id="index">
+    <div id="sticker2"></div>
+    <P><b>Behan man ja🥹.</b>
+        <br>
+       Werna is dafa Unglee👆🏻 tedhe karnr parege🤨.
+        <br>
+        Sede tarah man ja😏.
+        <br>
+        Haaa Ni to keya🤨.    
+    </P>
+    <button onclick="location.href='3index.html'">Ok❤️</button>   
+    <button style="margin-left:15px;" id="move" onclick="this.style.top=Math.random()*200+'px';this.style.right=Math.random()*200+'px';">NO👿</button>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+//Third page of HTML
+<body id="body3">
+    <div id="sticker3"></div>
+    <p>I know you will forgive me🥰.
+        <br>
+       Thank you sweety💕. 
+    </p>
+    <button onclick="location.href='4index.html'">Click me!!</button>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body >
+//Four page of HTML file
+    <h2>This is for you😽🥰😘.</h2>
+    <div id="sticker4"></div>
+   
+   
+</body>
+</html>
+//CSS part
+body{
+    background-color: rgb(249, 213, 219);
+    text-align: center;
+}
+button{
+    border-radius: 5px;
+    background-color: pink;
+}
+#sticker{
+    height: 200px;
+    width: 200px;
+    margin-left: 450px;
+    background-image: url("cry.webp");
+    background-size: cover;
+}
+#sticker2{
+    height: 200px;
+    width: 200px;
+    margin-left: 450px;
+    background-image: url("knife.webp");
+    background-size: cover;
+}
+#sticker3{
+    height: 200px;
+    width: 200px;
+    margin-left: 450px;
+    background-image: url("girl.webp");
+    background-size: cover;
+}
+#move{
+    position:absolute;
+    transition:0.3s;
+}
+#sticker4{
+    height: 200px;
+    width: 200px;
+    margin-left: 450px;
+    background-image: url("bouqet.webp");
+    background-size: cover;
+}
